@@ -1,0 +1,7 @@
+# Multi-Agent System - CrewAI
+crewai>=1.10.0
+crewai-tools>=1.10.0
+python-dotenv>=1.0.0
+
+# Optional: for web search (set SERPER_API_KEY in .env)
+# Uses SerperDevTool from crewai_tools when key is present
